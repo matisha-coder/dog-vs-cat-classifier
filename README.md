@@ -31,7 +31,7 @@ This project implements a Convolutional Neural Network (CNN) model to classify i
 3. Run the Jupyter Notebook  
 
 📈 Results
-The model successfully classifies images of cats and dogs using CNN-based feature extraction.
+The model successfully classifies images of cats (0) and dogs (1) using CNN-based feature extraction.
 
 🔮 Future Improvements
 - Improve model accuracy with hyperparameter tuning  
